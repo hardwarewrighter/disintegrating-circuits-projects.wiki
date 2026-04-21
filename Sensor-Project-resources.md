@@ -1,8 +1,9 @@
 on the 4/20 call it was recommended to start with Arduino for people who want to learn how to build sensor projects.
 
 ## example hardware kits:
-*  https://www.amazon.com/dp/B07CTFVM1L/ includes the Arduino but not a lot of sensors
-*  https://www.amazon.com/ELEGOO-Upgraded-Tutorial-Compatible-MEGA2560/dp/B01MG49ZQ5 excludes the Arduino but has lots of sensors
+*  https://www.amazon.com/dp/B07CTFVM1L/ - includes the Arduino but not a lot of sensors
+*  https://www.amazon.com/ELEGOO-Upgraded-Tutorial-Compatible-MEGA2560/dp/B01MG49ZQ5 - excludes the Arduino but has lots of sensors
+* https://www.amazon.com/Arduino-Sensor-Kit-Base-TPX00031/dp/B08W9X7C3H - modular combo of processor board and sensors
 
 (The one I used years ago is out of stock.  Feel free to add other resources from other stores.)
 
