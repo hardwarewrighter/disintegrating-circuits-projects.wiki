@@ -8,5 +8,5 @@ Some ideas discussed:
 * bird identification, from audio (Cornell App) or video (Bird Feeders with Cameras and subscription to AI service)
 * pool chemistry monitor; pool safety monitor
 * weather station (wind speed, direction, water gauge, temperature, barometric pressure)
-* pest deterence (chase duck from pool, chase turkey from plants)
-* using tools to analyze cirtuits (avoid magic smoke)
+* pest deterrence (chase duck from pool, chase turkey from plants)
+* using tools to analyze circuits (avoid magic smoke)
