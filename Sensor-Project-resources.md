@@ -17,6 +17,7 @@ on the 4/20 call it was recommended to start with Arduino for people who want to
 
 ## Video resources:
 * https://www.youtube.com/@adafruit - projects/kits
-* https://www.youtube.com/@HardwareHaven - homelab
+* https://www.youtube.com/@handsonkatie - homelab and gadgets
+* https://www.youtube.com/@HardwareHaven - homelab and systems
 
 please update this page with your suggested links
