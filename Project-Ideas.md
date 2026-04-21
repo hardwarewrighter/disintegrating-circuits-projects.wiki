@@ -9,3 +9,4 @@ Some ideas discussed:
 * pool chemistry monitor; pool safety monitor
 * weather station (wind speed, direction, water gauge, temperature, barometric pressure)
 * pest deterence (chase duck from pool, chase turkey from plants)
+* using tools to analyze cirtuits (avoid magic smoke)
